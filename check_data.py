@@ -1,0 +1,14 @@
+import sqlite3
+
+connection = sqlite3.connect("database/ecommerce.db")
+cursor = connection.cursor()
+
+tables = ["customers", "products", "orders", "order_items"]
+
+for table in tables:
+    cursor.execute(f"SELECT COUNT(*) FROM {table}")
+    count = cursor.fetchone()[0]
+
+    print(table, ":", count, "records")
+
+connection.close()
