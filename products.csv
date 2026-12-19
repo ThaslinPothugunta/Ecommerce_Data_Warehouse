@@ -1,0 +1,51 @@
+product_id,product_name,category,unit_price,supplier
+101,Water Bottle,Home & Kitchen,1450,Supplier B
+102,Backpack,Fashion,1700,Supplier D
+103,Football,Sports,1850,Supplier A
+104,Keyboard,Electronics,1150,Supplier B
+105,Football 1,Sports,600,Supplier C
+106,Face Wash,Beauty,520,Supplier B
+107,Novel,Books,350,Supplier A
+108,Wrist Watch,Accessories,5650,Supplier A
+109,Coffee Maker,Home & Kitchen,4450,Supplier B
+110,Keyboard 1,Electronics,2950,Supplier D
+111,Skincare Set,Beauty,2850,Supplier B
+112,Sneakers,Fashion,2200,Supplier B
+113,Novel 1,Books,150,Supplier B
+114,Water Bottle 1,Home & Kitchen,1500,Supplier D
+115,Sneakers 1,Fashion,2900,Supplier B
+116,Keyboard 1,Electronics,3100,Supplier A
+117,Yoga Mat,Sports,1300,Supplier B
+118,Cookbook,Books,800,Supplier C
+119,Sneakers 1,Fashion,2600,Supplier A
+120,Jeans,Fashion,2150,Supplier C
+121,Backpack 2,Fashion,1100,Supplier C
+122,Coffee Maker 2,Home & Kitchen,8300,Supplier D
+123,Football 2,Sports,1550,Supplier A
+124,Keyboard 2,Electronics,2350,Supplier B
+125,Face Wash 2,Beauty,320,Supplier A
+126,Keyboard 2,Electronics,4500,Supplier D
+127,Coffee Maker 2,Home & Kitchen,5800,Supplier D
+128,Skincare Set 2,Beauty,2100,Supplier A
+129,Desk Lamp,Home & Kitchen,2300,Supplier B
+130,Backpack 2,Fashion,950,Supplier D
+131,Laptop,Electronics,71600,Supplier B
+132,Coffee Maker 2,Home & Kitchen,7300,Supplier A
+133,Water Bottle 2,Home & Kitchen,1200,Supplier C
+134,Keyboard 2,Electronics,2600,Supplier C
+135,Novel 2,Books,650,Supplier D
+136,Wrist Watch 2,Accessories,8050,Supplier B
+137,Jeans 2,Fashion,2200,Supplier D
+138,T-shirt,Fashion,1300,Supplier C
+139,Desk Lamp 2,Home & Kitchen,2250,Supplier A
+140,Wrist Watch 2,Accessories,4650,Supplier B
+141,Novel 3,Books,650,Supplier D
+142,Cookbook 3,Books,950,Supplier B
+143,Cricket Bat,Sports,3900,Supplier B
+144,Headphones,Electronics,4400,Supplier C
+145,Headphones 3,Electronics,3800,Supplier C
+146,Sneakers 3,Fashion,2450,Supplier B
+147,Laptop 3,Electronics,47350,Supplier B
+148,Yoga Mat 3,Sports,800,Supplier D
+149,Novel 3,Books,450,Supplier D
+150,Yoga Mat 3,Sports,1850,Supplier B
